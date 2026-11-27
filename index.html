@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sint-Tok</title>
 <link rel="manifest" href="manifest.json">
-<link rel="icon" href="icon.svg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#c8102e">
 <style>
   :root { --red:#c8102e; --gold:#f5c542; }
@@ -48,6 +49,7 @@
 
 <script>
 const AANTAL = 7;
+const OPEN_OP = Date.parse('2026-12-05T14:00:00+01:00'); // Nederlandse tijd (CET)
 const $ = s => document.querySelector(s);
 const feed = $('#feed');
 let videos = [];
@@ -67,6 +69,7 @@ function md(t) {
 }
 
 async function laad() {
+  if (Date.now() < OPEN_OP) return teVroeg();
   try { videos = await (await fetch('videos/videos.json', {cache:'no-store'})).json(); } catch { videos = []; }
   const keuze = shuffle(videos.slice()).slice(0, AANTAL);
   keuze.forEach((f, i) => feed.appendChild(maakSlide(f, i, keuze.length)));
@@ -75,6 +78,16 @@ async function laad() {
   try { tekst = await (await fetch('gedicht.md', {cache:'no-store'})).text(); } catch {}
   feed.insertAdjacentHTML('beforeend', `<section class="slide gedicht" data-end="1"><div class="box">${md(tekst)}</div></section>`);
   observeer();
+}
+
+async function teVroeg() {
+  $('#hint')?.remove();
+  document.querySelector('.top')?.remove();
+  let tekst = '# Hé Manuela, niet gluren!';
+  try { tekst = await (await fetch('te-vroeg.md', {cache:'no-store'})).text(); } catch {}
+  feed.innerHTML = `<section class="slide gedicht"><div class="box">${md(tekst)}</div></section>`;
+  // staat de pagina open als de tijd aanbreekt? dan automatisch herladen
+  setInterval(() => { if (Date.now() >= OPEN_OP) location.reload(); }, 15000);
 }
 
 function maakSlide(f, i, n) {
