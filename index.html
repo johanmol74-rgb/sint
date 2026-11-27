@@ -36,19 +36,13 @@
   #start button { background:var(--gold); color:#3a2a1a; border:0; border-radius:999px; padding:16px 32px; font-size:1.2rem; font-weight:700; cursor:pointer; }
   #start .e { font-size:5rem; }
   .leeg { display:grid; place-items:center; text-align:center; padding:30px; }
+  #hint { position:fixed; top:48px; left:50%; transform:translateX(-50%); z-index:7; background:#0008; padding:6px 14px; border-radius:999px; font-size:.85rem; pointer-events:none; }
   canvas { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:6; }
 </style>
 </head>
 <body>
-<div id="start">
-  <div>
-    <div class="e">🎅</div>
-    <h1>Sint-Tok</h1>
-    <p>De Sint heeft een paar filmpjes voor je uitgekozen…</p>
-    <button id="go">▶ Start</button>
-  </div>
-</div>
 <div class="top"><small>Volgend</small>|<small>Voor jou</small></div>
+<div id="hint">🔇 Tik voor geluid</div>
 <div id="feed"></div>
 <canvas id="c"></canvas>
 
@@ -117,12 +111,17 @@ function hartje(s, e) {
   s.querySelector('.like')?.classList.add('liked');
 }
 
-let eindeGezien = false;
+let eindeGezien = false, geluid = false;
+function geluidAan() {
+  if (geluid) return; geluid = true; $('#hint')?.remove();
+  document.querySelectorAll('video').forEach(v => { if (!v.paused) v.muted = false; });
+}
+['pointerdown','touchstart','keydown','wheel'].forEach(e => addEventListener(e, geluidAan, {once:false, passive:true}));
 function observeer() {
   const io = new IntersectionObserver(es => es.forEach(en => {
     const v = en.target.querySelector('video');
     if (en.isIntersecting) {
-      if (v) { v.muted = false; v.play().catch(() => { v.muted = true; v.play().catch(()=>{}); }); en.target.classList.remove('paused'); }
+      if (v) { v.muted = !geluid; v.play().catch(() => { v.muted = true; v.play().catch(()=>{}); }); en.target.classList.remove('paused'); }
       if (en.target.dataset.end && !eindeGezien) { eindeGezien = true; confetti(); }
     } else if (v) { v.pause(); v.currentTime = 0; }
   }), { threshold: .7 });
@@ -141,11 +140,7 @@ function confetti() {
   })();
 }
 
-// Start-knop = gebruikersinteractie, dus geluid mag aan
-$('#go').onclick = async () => {
-  $('#start').remove();
-  await laad();
-};
+laad();
 </script>
 </body>
 </html>
