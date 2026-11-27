@@ -1,23 +1,24 @@
 # Een gedicht voor Manuela
 
-Lieve Manuela, de Sint komt op bezoek,
-want jij leest zo graag in een heerlijk boek.
-Is je boek uit, dan pak je je telefoon,
-voor een uurtje TikTok, dat is dan jouw loon.
+Lieve Manuela, dit gedicht is voor jou,
+ik schreef het zelf (papa hielp, hij wist wat ik wou).
 
-Patat is je favoriet, dat is zeker en vast,
-maar "iets fatsoenlijks" voor het gezin, dat is jouw last.
-Dus eerst komt de groente, de friet komt daarna,
-en stiekem eet jij de grootste portie, ja ja!
+Jij leest graag boeken, dat weet ik best,
+en TikTok kijken vind je ook leuk, dat is de rest.
 
-Je lievelingsdier is de eekhoorn, dat klopt,
-maar Piet is er drie uur lang achteraan gehopt.
-Hij klom in een boom en hij viel in een plas,
-want een eekhoorn is sneller dan Piet ooit was.
+Jij eet graag patat, dat vind je zo fijn,
+maar wij moeten iets fatsoenlijks eten, dat moet zijn.
 
-Gelukkig is het geurtje van je lijstje gelukt,
-Piet is een held, en hij is er blij en opgelucht.
-Maar van een eekhoorn? Dat kostte te veel geld,
-dus spuit het maar op, zoals een Sinterklaasheld!
+Je lievelingsdier is de eekhoorn, zo klein,
+maar dat was voor Piet te ingewikkeld, dat zal zo zijn.
+Papa zegt: "Een eekhoorn, dat lukte hem niet."
+Dus Piet had een beetje verdriet.
 
-*Groetjes van Sinterklaas en zijn Pieten* 🎅🐿️
+Maar het geurtje van je lijst is wél gelukt,
+Piet was heel blij en een beetje opgelucht.
+Het is geen geurtje van een eekhoorn, sorry hoor,
+maar het ruikt best lekker, spuit maar door!
+
+Veel plezier met je cadeau!
+
+*Gemaakt door mij, met hulp van papa* 🎅🐿️
