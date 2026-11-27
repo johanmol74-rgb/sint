@@ -1,0 +1,4 @@
+Zet hier je korte filmpjes (.mp4, .webm, .mov, .m4v) in, bij voorkeur staand (9:16).
+De bestandsnaam wordt als onderschrift getoond (zonder .mp4).
+Houd elk bestand klein (liefst < 15 MB; GitHub-limiet is 100 MB per bestand).
+Run daarna .\publiceer.ps1 in de hoofdmap.
