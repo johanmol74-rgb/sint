@@ -1,23 +1,23 @@
 # Een gedicht voor Manuela
 
-Lieve Manuela, het was weer een jaar,
-jij zorgde voor iedereen, dat zagen we klaar.
-Maar ook voor jezelf nam je tijd, dat is fijn:
-een boek en wat TikTok, wat kan er mooier zijn?
+Lieve Manuela, de Sint komt op bezoek,
+want jij leest zo graag in een heerlijk boek.
+Is je boek uit, dan pak je je telefoon,
+voor een uurtje TikTok, dat is dan jouw loon.
 
-Patat vind jij lekker, dat zeg je met een lach,
-maar het gezin moet iets "fatsoenlijks" eten, elke dag.
-Dus kook je gezond, al snak je naar friet,
-en dat vindt de Sint lief, dat ontgaat hem niet!
+Patat is je favoriet, dat is zeker en vast,
+maar "iets fatsoenlijks" voor het gezin, dat is jouw last.
+Dus eerst komt de groente, de friet komt daarna,
+en stiekem eet jij de grootste portie, ja ja!
 
-Je lievelingsdier is de eekhoorn, zo snel en zo klein,
-maar voor Piet was dat ingewikkeld: te lastig, het kon niet zijn.
-Dat beestje is slim en het rent altijd weg,
-dus kreeg Piet van de Sint een flinke veeg. 🐿️
+Je lievelingsdier is de eekhoorn, dat klopt,
+maar Piet is er drie uur lang achteraan gehopt.
+Hij klom in een boom en hij viel in een plas,
+want een eekhoorn is sneller dan Piet ooit was.
 
-Een geurtje stond op je verlanglijst, en dat is gelukt!
-Piet is er blij mee, hij is helemaal opgelucht.
-Alleen niet van een eekhoorn, dat had je al gedacht,
-maar het ruikt vast heerlijk: fijne Sinterklaasnacht!
+Gelukkig is het geurtje van je lijstje gelukt,
+Piet is een held, en hij is er blij en opgelucht.
+Maar van een eekhoorn? Dat kostte te veel geld,
+dus spuit het maar op, zoals een Sinterklaasheld!
 
-*Groetjes van Sinterklaas en zijn Pieten* 🎅
+*Groetjes van Sinterklaas en zijn Pieten* 🎅🐿️
